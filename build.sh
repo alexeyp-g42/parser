@@ -1,0 +1,1 @@
+docker build -t normalize_contacts .
